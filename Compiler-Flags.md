@@ -20,7 +20,7 @@ CMake offers native support for user defined compiler optimization flags through
 
 `cmake DCMAKE_CXX_FLAGS="-rdynamic" ..`
 
-Currently users may see a performance benefit from also setting `CMAKE_C_FLAGS` for the pure C portion of VPIC, however this will ultimately be phased out in favor of pure C++.
+Currently users may see a performance benefit from also setting `CMAKE_C_FLAGS` (same flags) for the pure C portion of VPIC, however this will ultimately be phased out in favor of pure C++.
 
 ## Intel
 
