@@ -1,7 +1,7 @@
 The section address the following two compilers: 
 
-1) Intel `icpc`; 
-2) GNU `g++`; 
+1) Intel (`icpc`); 
+2) GNU/GCC (`g++`); 
 
 However please note different/additional compilers are supported (if you find any issues with a specific compiler, please let us know)
 
