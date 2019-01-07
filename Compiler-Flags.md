@@ -1,4 +1,9 @@
-The section address the following two compilers: a) `icpc` (intel); b) `g++` (GNU); however please note different/additional compilers are supported (if you find any issues with a specific compiler, please let us know)
+The section address the following two compilers: 
+
+1) Intel `icpc`; 
+2) GNU `g++`; 
+
+However please note different/additional compilers are supported (if you find any issues with a specific compiler, please let us know)
 
 ## Platform Specific Options
 
