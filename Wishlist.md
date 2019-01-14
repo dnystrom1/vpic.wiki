@@ -3,7 +3,7 @@ Below is a list of features that have been discussed as desirable, but (as of th
 1) PMI Boundary Conditions 
 2) Convert VPIC to C++ only
 3) Extend the 2 stage compile to a single stage which allows for constant propagation
-3) Remove void casts
+3) Remove `void` casts throughout the code
 4) Extended support for particle shapes / higher order particles
 5) Increase testing and code coverage 
 6) Parallelization of `hydro_p` routines
