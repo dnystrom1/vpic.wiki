@@ -18,7 +18,7 @@ This means that for good performance, you *must* compile VPIC on a per-platform 
 
 CMake offers native support for user defined compiler optimization flags through the `CMAKE_CXX_FLAGS` variable. Users should set the variable when invoking CMake to compile the core VPIC library. This will likely look something like:
 
-`cmake DCMAKE_CXX_FLAGS="-rdynamic" ..`
+`cmake -DCMAKE_CXX_FLAGS="-rdynamic" ..`
 
 Currently users may see a performance benefit from also setting `CMAKE_C_FLAGS` (same flags) for the pure C portion of VPIC, however this will ultimately be phased out in favor of pure C++.
 
