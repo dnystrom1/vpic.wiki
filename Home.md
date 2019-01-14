@@ -4,4 +4,4 @@ This is very much a work in progress, but best efforts will be made to ensure it
 
 The following sections contains some interesting reading: 
 - [Compiler Flags](https://github.com/lanl/vpic/wiki/Compiler-Flags)
-- [Functionality Wishlist](https://github.com/lanl/vpic/wiki/Wishlist
+- [Functionality Wishlist](https://github.com/lanl/vpic/wiki/Wishlist)
