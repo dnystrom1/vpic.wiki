@@ -11,3 +11,4 @@ Below is a list of features that have been discussed as desirable, but (as of th
 8) A system to track performance regressions
 9) Appropriate documentations
 10) Configurable number of Newton-Raphson iterations in the intrinsics versions of VPIC
+11) Inbuilt tracers (not implemented in the input deck)
