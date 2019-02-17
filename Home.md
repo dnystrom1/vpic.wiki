@@ -1,4 +1,4 @@
-Welcome to the VPIC wiki!
+Welcome to the VPIC wiki.
 
 This is very much a work in progress, but best efforts will be made to ensure it contains useful information and is kept up to date.
 
